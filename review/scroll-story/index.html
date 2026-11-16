@@ -6,41 +6,28 @@
   <meta name="theme-color" content="#2d211b">
   <meta name="robots" content="noindex,nofollow">
   <title>Память. Понять, что меняется</title>
-  <link rel="stylesheet" href="story.css?v=4">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="story.css?v=manual-1">
+  <script src="story.js?v=manual-1" defer></script>
 </head>
 <body>
-  <a class="skip" href="#story">Перейти к истории</a>
   <main id="story" aria-label="Память. Понять, что меняется"></main>
-  <button class="film-play" id="film-play" aria-label="Поставить историю на паузу">Пауза Ⅱ</button>
-  <button class="contents-button" id="contents-open" aria-haspopup="dialog">Главы <span aria-hidden="true">☰</span></button>
-  <dialog id="contents" aria-labelledby="contents-title">
-    <div class="dialog-top"><span>Память</span><button id="contents-close" aria-label="Закрыть главы">×</button></div>
-    <h2 id="contents-title">Вернуться к важному</h2>
-    <nav id="chapter-links" aria-label="Главы истории"></nav>
-    <p class="playback-note">История идёт сама. Свайп переводит к другому эпизоду, после него просмотр продолжается. Чтобы остановиться, нажмите «Пауза».</p>
-    <a class="source-link" href="#medical" id="medical-link">О модели и медицинских источниках</a>
-  </dialog>
-  <section id="medical" class="medical" aria-labelledby="medical-title">
-    <p class="kicker">ОБ ЭТОЙ ИСТОРИИ</p>
-    <h2 id="medical-title">Понять механизм.<br>Обсудить причину.</h2>
-    <p>Все изображения служат для общего объяснения. Это учебные модели, а не снимки или результаты обследования конкретного человека.</p>
-    <details><summary>Что показано условно</summary>
-      <p>Масштабы анатомических структур условны. Светлые точки обозначают кислород, а короткая подсветка промежутков между участками миелина показывает электрический процесс. Это разные обозначения, не молекулярная симуляция.</p>
-      <p>Пример встречи объясняет восприятие, связывание и воспроизведение информации. Он не изображает точную карту нейронных путей или отдельное «хранилище» воспоминаний.</p>
-      <p>Сравнения сосудов и нервных волокон не показывают заболевание пациента, его развитие во времени или результат лечения. В сосудистом эпизоде представлен один возможный вариант изменения, а не единственный механизм нарушений мелких сосудов.</p>
-    </details>
-    <details><summary>Медицинская редактура и источники</summary>
-      <p>Анатомическая точность и окончательные медицинские формулировки требуют согласования с Юлией Олеговной. Причину жалоб, наличие дефицита B12 и необходимость лечения определяет врач. История не рекомендует менять или возобновлять лекарственную терапию.</p>
+  <noscript><p class="no-script">Для показа анатомических кадров включите JavaScript. Раздел с медицинскими источниками доступен ниже.</p></noscript>
+  <footer id="medical" class="medical" aria-labelledby="medical-title">
+    <h2 id="medical-title">Похожие жалобы могут иметь разные причины</h2>
+    <p>Расскажите врачу, что изменилось и что раньше, по вашим ощущениям, помогало. Это поможет разобраться в причинах и обсудить подходящую помощь.</p>
+    <details>
+      <summary>О моделях и медицинских источниках</summary>
+      <p>Светлые метки в капилляре обозначают кислород. Подсветка промежутков между участками миелина показывает электрический процесс. Масштабы и скорость условны. Сравнения показывают учебные образцы, а не результаты обследования и не действие лечения.</p>
       <ul>
-        <li><a href="https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH ODS: витамин B12 и нервная система</a></li>
-        <li><a href="https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/memory-forgetfulness-and-aging-whats-normal-and-whats-not" target="_blank" rel="noopener noreferrer">NIA: память, забывчивость и возможные причины</a></li>
-        <li><a href="https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments" target="_blank" rel="noopener noreferrer">NIA: сосудистые изменения и когнитивные функции</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/29786083/">Внимание и запоминание · Wittig и соавт.</a></li>
+        <li><a href="https://www.ncbi.nlm.nih.gov/books/NBK54112/">Физиология доставки кислорода</a></li>
+        <li><a href="https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments">NIA · мелкие сосуды и когнитивные функции</a></li>
+        <li><a href="https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/">NIH ODS · витамин B12 и нервная система</a></li>
+        <li><a href="https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/memory-forgetfulness-and-aging-whats-normal-and-whats-not">NIA · возможные причины забывчивости</a></li>
       </ul>
     </details>
-    <p class="edition">Версия для согласования · Living Anatomy · 9 эпизодов</p>
-    <a href="#episode-1" class="return-link">К началу истории ↑</a>
-  </section>
-  <noscript><p class="no-script">Для анимации нужен JavaScript. <a href="../cinematic-mobile/index.html">Открыть предыдущую версию</a>. Медицинские пояснения и источники доступны ниже.</p></noscript>
-  <script src="story.js?v=4" defer></script>
+    <p class="edition">Версия для согласования с Юлией Олеговной</p>
+  </footer>
 </body>
 </html>
